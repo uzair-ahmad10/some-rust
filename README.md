@@ -72,19 +72,6 @@ For each topic:
 4. Add your own examples to the file.
 5. Rebuild the project to confirm that your code compiles.
 
-## Practice Ideas
-
-After understanding an example, try these exercises:
-
-- Rewrite an example without copying the original code.
-- Add input from the user.
-- Convert a function to accept a reference.
-- Replace `match` with `if let` where it improves clarity.
-- Define an enum and write a function that handles every variant.
-- Create a struct and add methods using `impl`.
-- Handle an invalid result instead of calling `unwrap()`.
-- Add loops or vectors to an existing example.
-
 ## Project Structure
 
 ```text
